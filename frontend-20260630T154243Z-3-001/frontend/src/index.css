@@ -1,0 +1,27 @@
+:root {
+  --ink: #1c2536;
+  --canvas-bg: #f6f7fb;
+  --node-bg: #ffffff;
+  --node-border: #dde1ea;
+  --node-radius: 10px;
+  --accent: #f2b84b;
+  --accent-hover: #e0a936;
+  --text-primary: #1c2536;
+  --text-secondary: #6b7280;
+  --shadow-elevated: 0 8px 24px rgba(28, 37, 54, 0.18);
+  --shadow-node: 0 1px 3px rgba(28, 37, 54, 0.08);
+  --font-ui: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  background: var(--canvas-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}

@@ -1,0 +1,96 @@
+.base-node {
+  position: relative;
+  min-width: 220px;
+  background: var(--node-bg);
+  border: 1px solid var(--node-border);
+  border-radius: var(--node-radius);
+  box-shadow: var(--shadow-node);
+  font-family: var(--font-ui);
+}
+
+.base-node-header {
+  background: var(--ink);
+  color: #ffffff;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.base-node-body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--text-primary);
+}
+
+.base-node-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.base-node-field input,
+.base-node-field select {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-primary);
+  text-transform: none;
+  letter-spacing: normal;
+  border: 1px solid var(--node-border);
+  border-radius: 6px;
+  padding: 6px 8px;
+  width: 100%;
+  box-sizing: border-box;
+  background: #fbfbfd;
+}
+
+.base-node-field input:focus,
+.base-node-field select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(242, 184, 75, 0.25);
+}
+
+/* React Flow injects this class onto every Handle element */
+.react-flow__handle {
+  width: 10px;
+  height: 10px;
+  background: #f5a623;
+  border: 2px solid #ffffff;
+  box-shadow: var(--shadow-node);
+}
+.base-node-textarea {
+  width: 100%;
+  font-family: var(--font-ui);
+  font-size: 13px;
+  color: var(--text-primary);
+  border: 1px solid var(--node-border);
+  border-radius: 6px;
+  padding: 6px 8px;
+  box-sizing: border-box;
+  resize: none;
+}
+
+.base-node-textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(242, 184, 75, 0.25);
+}
+/* Force consistent handle styling everywhere, overriding any conflicting rules */
+.react-flow .react-flow__handle {
+  width: 10px !important;
+  height: 10px !important;
+  background: #f5a623 !important;
+  border: 2px solid #ffffff !important;
+  border-radius: 50% !important;
+  box-shadow: var(--shadow-node) !important;
+}
